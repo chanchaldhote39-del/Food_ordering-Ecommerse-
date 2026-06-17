@@ -1,0 +1,20 @@
+.hero{
+    min-height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media(max-width:768px){
+    .hero{
+        min-height: 300px;
+    }
+}
+
+input::placeholder{
+    font-style: italic;
+}

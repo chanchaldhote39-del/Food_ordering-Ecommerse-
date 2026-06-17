@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+.navbar-nav{
+  display: flex !important;
+}
+
+.nav-link{
+  color: white !important ;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.navbar-brand{
+  color: white !important;
+}
+
+.navbar-brand:hover{
+    color:#ffc107 !important;
+    transform : translateY(-2px);
+    transition : color 0.3s ease, transform 0.3s ease;
+}
+
+.navbar-brand:hover svg{
+    animation: shake 0.3s ease;
+}
+
+@keyframes shake{
+    0% {transform: rotate(0deg);}
+    25% {transform: rotate(-5deg);}
+    50% {transform: rotate(5deg);}
+    75% {transform: rotate(-3deg);}
+    100% {transform: rotate(0deg);}
+}
+
+.nav-link:hover{
+   background-color: #ffc107 !important;
+   border-radius: 0.25rem;
+   color: #000 !important;
+   font-weight: bold;
+   transition :all 0.3s ease
+}
